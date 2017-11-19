@@ -1,7 +1,7 @@
 Welcome to the RPG2 wiki!
 
 This is a list of all the broad view features i need to add to the game before i have a functioning level:
-* -Clean up gamestates -
+* - Clean up gamestates -
 *  - give each gamestate a string name so i can see what they actually do
 *  - set all gamestate functiality in the actual game state class so i can track its actions
 * -Allow character to reach the interactable before interacting 
