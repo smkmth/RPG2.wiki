@@ -8,9 +8,11 @@ This is a list of all the broad view features i need to add to the game before i
 
 * -On Screen GUI 
 * -Equipment   
-* -Clean up Pause menu
+* - Clean up Pause menu
+*    -All the buttons do somthing
+* - working options menu
 * -clean up inventory menu
-* -Save player location - set player location on load
+* - Save player location - set player location on load
 * -Item subcatogaries
 * -Use items - some kind of thing which handles how items actually work 
 * -use surrounding stuff eg. computer terminals ect.
